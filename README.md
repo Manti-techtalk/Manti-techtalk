@@ -1,158 +1,212 @@
-<div align="center">
+ <div align="center">
 
 # Manti Mokone
 
-### Software Engineer · Backend Systems · Applied AI
+### Backend Software Engineer
+
+**Distributed Systems · Backend Infrastructure · Applied AI**
 
 Computer Science @ St. Lawrence University
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manti%20Mokone-0A66C2?style=flat\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/manti-mokone/)
-[![GitHub](https://img.shields.io/badge/GitHub-Manti--techtalk-181717?style=flat\&logo=github)](https://github.com/Manti-techtalk)
-![Profile Views](https://komarev.com/ghpvc/?username=Manti-techtalk\&style=flat\&color=7c3aed)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manti_Mokone-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manti-mokone/)
+[![GitHub](https://img.shields.io/badge/GitHub-Manti--techtalk-181717?style=flat&logo=github&logoColor=white)](https://github.com/Manti-techtalk)
+![Profile Views](https://komarev.com/ghpvc/?username=Manti-techtalk&style=flat&color=64748b)
 
 </div>
 
 ---
 
-## About
+## `$ whoami`
 
-I'm a software engineer focused on **backend infrastructure, automation, applied AI, and production systems**.
+I'm a Computer Science student and software engineer interested in designing, building, and operating backend systems.
 
-I enjoy building systems that have to do more than work in a demo: APIs, background workers, distributed workflows, browser automation, data pipelines, authentication systems, cloud infrastructure, and user-facing products.
+My engineering work focuses on **distributed application architecture, asynchronous processing, API design, database systems, cloud infrastructure, and automation**.
 
-Currently building **AutonLabs**, where I'm developing **Flow**, a career platform for job discovery, application automation, recruiter outreach, resume tooling, and application tracking.
+I enjoy working on problems involving system reliability, data flow, concurrency, performance, and the infrastructure required to support production applications.
+
+Currently, I'm building **[Flow](https://autonlabs.co)** at AutonLabs — an AI-powered career platform that automates parts of the job application process through browser automation, integrations, and distributed backend workflows.
 
 ```text
-Current focus
-├── Backend & distributed systems
-├── Agentic and browser automation
-├── API & database performance
-├── Applied AI
-├── Cloud infrastructure
-└── Shipping production software
+manti@engineering:~$ cat interests.txt
+
+backend architecture
+distributed systems
+database engineering
+async task orchestration
+cloud infrastructure
+automation systems
+applied artificial intelligence
+performance engineering
 ```
 
 ---
 
-## Featured Work
+## Engineering Highlights
 
-### Flow · AutonLabs
-
-**Django · PostgreSQL · Redis · Celery · Next.js · React Native · AWS**
-
-A production career platform built around job discovery, application automation, recruiter outreach, resume tooling, integrations, and application tracking.
-
-* Built a distributed backend using **Django, PostgreSQL, Redis, and Celery**
-* Developed browser automation across multiple ATS platforms including **Greenhouse, Lever, Ashby, Workable, and JazzHR**
-* Designed asynchronous application-processing pipelines with background workers, retries, and failure handling
-* Built Gmail, Calendar, and GitHub integrations
-* Developed REST APIs and supporting infrastructure for web and mobile clients
-* Shipped both web and mobile applications backed by the same production API
-* Built CI/CD and deployment infrastructure for rapid iteration and production releases
-
-**Live:** [autonlabs.co](https://autonlabs.co)
+| Area | Engineering Work |
+|---|---|
+| Backend Architecture | Django, FastAPI, REST APIs, service design |
+| Distributed Processing | Celery, Redis, asynchronous workers |
+| Database Systems | PostgreSQL, SQL, data modeling |
+| Infrastructure | AWS, Docker, CI/CD, cloud deployments |
+| Automation | Browser automation, ATS integrations, task orchestration |
+| Algorithms | Minimax, alpha-beta pruning, hashing, search optimization |
+| Real-time Systems | WebSockets, Redis-backed application state |
 
 ---
 
-### Morabaraba AI Engine
+## Featured Engineering Projects
 
-**TypeScript · Game AI · Backend Architecture · Web Workers**
+### 01. Flow — AutonLabs
 
-Built a game-playing AI system for **Morabaraba**, a traditional Basotho strategy game, capable of playing across three difficulty modes: **Easy, Medium, and Hard**.
+**AI Career Automation Platform**
 
-* Developed the game-playing system and difficulty architecture for increasingly competitive play
-* Built three playable AI modes — **Easy, Medium, and Hard** — now serving **100+ active users**
-* Implemented advanced search techniques including **minimax, alpha-beta pruning, iterative deepening, Zobrist hashing, transposition tables, and move-ordering optimizations**
-* Engineered the harder game modes for deeper decision-making while maintaining responsive gameplay
-* Contribute to the **design, architecture, and implementation of the project's robust backend**, with a focus on reliability, scalability, maintainability, and clean service boundaries
-* Integrated the AI engine into the production game experience and moved expensive computation off the main thread using **Web Workers**
+[autonlabs.co](https://autonlabs.co)
 
-[View project](https://morabaraba-vert.vercel.app)
+`Python` `Django` `PostgreSQL` `Redis` `Celery` `Next.js` `React Native`
 
----
+Building a production platform that automates job discovery, application workflows, recruiter outreach, resume tooling, and application tracking.
 
-### Loc
+**Backend Engineering**
 
-**FastAPI · Next.js · PostgreSQL · Redis · AWS S3 · WebSockets**
+- Architected backend services using Django and Django REST Framework.
+- Designed asynchronous application-processing workflows using Celery and Redis.
+- Built browser automation integrations across ATS platforms, including Greenhouse, Lever, Ashby, Workable, and JazzHR.
+- Implemented background processing, retries, and failure-handling mechanisms for application workflows.
+- Developed integrations with Gmail, Google Calendar, and GitHub.
+- Designed REST APIs supporting both web and mobile clients.
+- Worked on deployment infrastructure, CI/CD, and production application operations.
 
-A secure file-sharing and real-time communication platform.
-
-* Built backend services and REST APIs using **FastAPI**
-* Implemented real-time messaging using **WebSockets**
-* Used **Redis** for caching and transient application state
-* Added cloud-backed file storage with **AWS S3**
-* Integrated a Gemini-powered assistant into the application
-* Deployed and operated the platform using AWS infrastructure
+**Engineering Focus:** Backend architecture, task orchestration, API design, third-party integrations, and production reliability.
 
 ---
 
-## Engineering Stack
+### 02. Morabaraba AI Engine
+
+**Game AI · Search Algorithms · Computational Optimization**
+
+`TypeScript` `Minimax` `Alpha-Beta Pruning` `Zobrist Hashing` `Web Workers`
+
+Developed AI capabilities for Morabaraba, a traditional Basotho strategy game, supporting three difficulty levels: Easy, Medium, and Hard.
+
+**Technical Contributions**
+
+- Implemented adversarial game-search algorithms using minimax and alpha-beta pruning.
+- Applied iterative deepening to improve search depth management.
+- Implemented Zobrist hashing and transposition tables to optimize repeated position evaluation.
+- Developed move-ordering optimizations to improve search efficiency.
+- Designed multiple difficulty levels with increasingly sophisticated decision-making.
+- Integrated the engine into the production game experience.
+- Offloaded computationally expensive operations from the main thread using Web Workers.
+- Contributed to the broader backend architecture, with emphasis on maintainability, reliability, and service boundaries.
+
+**Engineering Focus:** Algorithm design, computational performance, search optimization, and backend architecture.
+
+[View Project](https://morabaraba-vert.vercel.app)
+
+---
+
+### 03. Loc
+
+**Secure File Sharing · Real-time Communication**
+
+`Python` `FastAPI` `Next.js` `PostgreSQL` `Redis` `AWS S3` `WebSockets`
+
+A file-sharing and real-time communication platform designed around secure file storage and interactive communication.
+
+**Technical Contributions**
+
+- Developed backend services and REST APIs using FastAPI.
+- Implemented real-time messaging using WebSockets.
+- Integrated Redis for caching and transient application state.
+- Designed cloud-backed file storage using AWS S3.
+- Integrated a Gemini-powered assistant.
+- Deployed and operated application infrastructure using AWS.
+
+**Engineering Focus:** API engineering, real-time communication, cloud storage, and application infrastructure.
+
+---
+
+## Technical Stack
 
 ### Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat\&logo=openjdk\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat\&logo=postgresql\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 
-### Backend & Data
+### Backend Engineering
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat\&logo=django\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat\&logo=fastapi\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat\&logo=flask\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat\&logo=redis\&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
-### Frontend
+### Databases & Data
 
-![React](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat\&logo=nextdotjs\&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat\&logo=react\&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-### Infrastructure & Tools
+### Infrastructure & DevOps
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat\&logo=amazonwebservices\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat\&logo=githubactions\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### Application Development
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 
 ---
 
-## Experience
+## Professional Experience
 
 ### Founder & Software Engineer — AutonLabs
 
-Building production infrastructure, automation systems, integrations, and product experiences for Flow.
+Building Flow, an AI-powered career automation platform.
+
+- Leading backend architecture and technical implementation.
+- Engineering distributed application workflows and automation infrastructure.
+- Building integrations, APIs, and production services.
+- Driving technical product development from architecture to deployment.
 
 ### Software Engineer Intern — OhBet LLC
 
-Built full-stack features using **Next.js, FastAPI, PostgreSQL, and AWS**, contributing to product growth and faster feature delivery.
+- Developed full-stack application features using Next.js and FastAPI.
+- Worked with PostgreSQL and AWS-backed infrastructure.
+- Contributed to application development and feature delivery.
 
 ### Software Engineer Intern — OptimusAI
 
-Worked on full-stack infrastructure, backend scalability, API performance, and production web systems.
+- Contributed to full-stack engineering and backend development.
+- Worked on API performance, backend scalability, and production web systems.
 
 ---
 
-## What I'm Interested In
-
-* Backend engineering
-* Distributed systems
-* System design
-* API and database performance
-* Infrastructure for automation agents
-* Applied AI systems
-* Cloud-native architecture
-* Developer tooling
-* Performance engineering
-
----
+## GitHub Activity
 
 <div align="center">
 
-### Let's Connect
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Manti-techtalk&show_icons=true&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manti-techtalk&layout=compact&hide_border=true&theme=transparent)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Manti-techtalk&hide_border=true&theme=transparent)
+
+</div>
+
+---
+
+## Connect
+
+<div align="center">
+
+**Building systems. Solving problems. Shipping software.**
 
 [LinkedIn](https://www.linkedin.com/in/manti-mokone/) · [Email](mailto:mokonemanti256@gmail.com) · [AutonLabs](https://autonlabs.co)
 
